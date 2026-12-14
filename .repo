@@ -1,0 +1,13 @@
+{
+  "repo": 1,
+  "name": "copad",
+  "what": "共同編輯筆記：開房共編、SSE 即時同步、md 預覽（hackmd-lite）",
+  "kind": "service",
+  "work": {
+    "run": "npm start"
+  },
+  "box": {
+    "node": "22",
+    "start": "node server.js"
+  }
+}
